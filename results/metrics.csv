@@ -1,0 +1,6 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,macro_roc_auc
+Histogram gradient boosting,80.79,76.52,81.94,77.20,97.07
+Logistic regression,80.68,77.48,80.55,77.19,96.77
+Categorical naive Bayes,70.06,72.03,77.76,69.92,94.34
+Weighted soft vote,80.11,77.82,82.17,77.56,96.99
+Feature-token Transformer,81.72,77.56,80.79,77.56,96.75
